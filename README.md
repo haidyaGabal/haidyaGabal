@@ -17,9 +17,9 @@ Passionate .NET Developer with hands-on experience building scalable web applica
 
 ## 🛠️ Tech Stack
 
-| Backend | Database & ORM | Architecture | Tools & Frontend |
-|---|---|---|---|
-| C#, .NET Core, ASP.NET Core, REST APIs, JWT, Identity | SQL Server, EF Core, LINQ | N-Tier, Repository Pattern, Unit of Work, AutoMapper, DTOs | Git, Swagger, Postman, HTML, CSS, JS, Bootstrap |
+| Backend | Database & ORM | Architecture | Testing | Tools & Frontend |
+|---|---|---|---|---|
+| C#, .NET Core, ASP.NET Core, REST APIs, JWT, Identity | SQL Server, EF Core, LINQ | N-Tier, Repository Pattern, Unit of Work, AutoMapper, DTOs | NUnit, xUnit, Unit Testing | Git, Swagger, Postman, HTML, CSS, JS, Bootstrap |
 
 ---
 
