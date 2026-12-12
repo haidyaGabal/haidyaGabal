@@ -1,165 +1,184 @@
-# 👋 Hi, I'm Haidy Gabal
+<!-- PROFILE HEADER -->
 
-<h3 align="center">Junior .NET Developer | ASP.NET Core Backend Developer</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Location-Egypt-0F6E56?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-.NET%20Development-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Open%20To-Opportunities-185FA5?style=for-the-badge" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:312E81,50:534AB7,100:0EA5A4&text=HAIDY%20GABAL&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=.NET%20BACKEND%20DEVELOPER&descSize=20&descAlignY=58&animation=fadeIn" width="100%" />
+
+### Turning ideas into reliable backend solutions.
+
+<p>
+  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 </p>
 
-<p align="center">
+<p>
   <a href="https://www.linkedin.com/in/haidy-gabal">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LET'S%20CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/haidyaGabal">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://github.com/haidyaGabal/haidyaGabal/blob/main/Haidy_Gabal_DotNet.pdf">
+    <img src="https://img.shields.io/badge/MY%20RESUME-0F766E?style=for-the-badge&logo=googledocs&logoColor=white"/>
   </a>
 </p>
 
----
+📍 Egypt &nbsp; | &nbsp; 💼 Open to Junior .NET Developer Opportunities
 
-## 🙋‍♀️ About Me
-
-I'm a **Junior .NET Developer** passionate about building scalable, maintainable, and efficient web applications.
-
-I specialize in backend development using **C#, .NET, ASP.NET Core, Entity Framework Core, and SQL Server**.
-
-I enjoy designing clean architectures, developing RESTful APIs, implementing secure authentication and authorization, and writing maintainable code following software engineering best practices.
-
-- 💻 Focused on **ASP.NET Core Backend Development**.
-- 🏗️ Interested in **Clean Architecture and Design Patterns**.
-- 🧪 Learning and practicing **Unit Testing with NUnit and xUnit**.
-- 📚 Continuously improving my problem-solving and software development skills.
-- 🎯 Looking for opportunities to grow as a .NET Developer.
+</div>
 
 ---
 
-## 🛠️ Technical Skills
+## 👩‍💻 Who Am I?
+
+```csharp
+public class Developer
+{
+    public string Name => "Haidy Gabal";
+    public string Role => "Junior .NET Developer";
+
+    public string[] MainTechnologies =>
+    {
+        "C#", "ASP.NET Core",
+        "Entity Framework Core",
+        "SQL Server", "REST APIs"
+    };
+
+    public string Mindset =>
+        "Write clean code. Build real solutions. Keep learning.";
+
+    public string CurrentFocus =>
+        "Backend Development & Software Engineering";
+}
+```
+
+I'm a passionate **.NET Developer** who enjoys transforming ideas into practical, maintainable web applications.
+
+My focus is building robust backend systems, designing clean architectures, developing RESTful APIs, and implementing secure authentication and authorization.
+
+I believe great software is not just about making things work — it's about making them **clean, reliable, and maintainable.**
+
+---
+
+## ⚡ My Tech Arsenal
+
+<div align="center">
 
 ### Backend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet" />
-</p>
 
-- C#
-- .NET / ASP.NET Core
-- ASP.NET Core MVC
-- RESTful Web APIs
-- Entity Framework Core
-- LINQ
-- Authentication & Authorization
-- JWT & ASP.NET Core Identity
+<img src="https://skillicons.dev/icons?i=cs,dotnet" />
+
+<p>
+  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Web%20API-512BD4?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Entity%20Framework%20Core-68217A?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Identity-512BD4?style=flat-square"/>
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square"/>
+</p>
 
 ### Database & Architecture
+
+<img src="https://skillicons.dev/icons?i=sqlserver" />
+
 <p>
-  <img src="https://skillicons.dev/icons?i=sqlserver" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Repository%20Pattern-534AB7?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Unit%20Of%20Work-534AB7?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Clean%20Architecture-0F766E?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Dependency%20Injection-0F766E?style=flat-square"/>
 </p>
 
-- SQL Server
-- Database Design
-- N-Tier Architecture
-- Clean Architecture Principles
-- Repository Pattern
-- Unit of Work
-- Dependency Injection
-- DTOs & AutoMapper
+### Testing & Tools
 
-### Testing
+<img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,postman,html,css,js,bootstrap" />
+
 <p>
-  <img src="https://img.shields.io/badge/NUnit-25A162?style=flat&logo=nunit&logoColor=white" />
-  <img src="https://img.shields.io/badge/xUnit-5C2D91?style=flat&logo=xunit&logoColor=white" />
+  <img src="https://img.shields.io/badge/NUnit-25A162?style=flat-square"/>
+  <img src="https://img.shields.io/badge/xUnit-5C2D91?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black"/>
 </p>
 
-- Unit Testing
-- Test-Driven Development Fundamentals
-- Writing Maintainable Test Cases
-
-### Tools & Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,postman,html,css,js,bootstrap" />
-</p>
-
-- Git & GitHub
-- Visual Studio
-- Swagger / OpenAPI
-- Postman
-- HTML, CSS, JavaScript
-- Bootstrap
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Things I've Built
 
 ### 📦 Shipping Management System
-A web-based shipping management application built using ASP.NET Core and a layered architecture.
+**A backend-focused shipping management solution.**
 
-**Key Features:**
 - Shipment creation and tracking.
 - Admin dashboard and shipment management.
 - User and role management.
-- Shipment status management.
-- Authentication and authorization.
+- Shipment status workflow.
+- Secure authentication and authorization.
 
-**Technologies:** C#, ASP.NET Core, Entity Framework Core, SQL Server, ASP.NET Core Identity.
+`C#` `ASP.NET Core` `EF Core` `SQL Server` `Identity`
+
+---
 
 ### 📅 Appointment Booking System
-A web application designed to manage appointment booking workflows.
+**An application focused on appointment management and organized backend development.**
 
-**Focus Areas:**
-- Organized project structure.
-- Backend development.
+- Structured project architecture.
 - Database integration.
-- Maintainable and scalable code.
+- Backend business logic.
+- Maintainable application structure.
 
-**Technologies:** C#, ASP.NET Core, SQL Server.
+`C#` `ASP.NET Core` `SQL Server`
+
+---
 
 ### 📁 C# Advanced File Handling
-A C# project exploring file system operations and advanced programming concepts.
+**Exploring file operations and advanced C# programming concepts.**
 
-**Topics Covered:**
-- File and directory operations.
+- File and directory management.
 - JSON serialization and deserialization.
-- Interfaces and OOP.
+- OOP and interfaces.
 - CRUD operations.
 
-**Technologies:** C#, .NET, JSON.
+`C#` `.NET` `JSON`
 
 ---
 
-## 📊 GitHub Statistics
+## 📈 GitHub Overview
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=haidyaGabal&show_icons=true&theme=transparent&hide_border=true&title_color=534AB7&icon_color=185FA5&text_color=888780" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=haidyaGabal&layout=compact&theme=transparent&hide_border=true&title_color=534AB7&text_color=888780" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=haidyaGabal&theme=transparent&hide_border=true&stroke=185FA5&ring=534AB7&fire=0F6E56&currStreakLabel=185FA5&sideLabels=534AB7&dates=888780" />
-</p>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=haidyaGabal&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE"/>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=haidyaGabal&theme=github-compact&hide_border=true&color=534AB7&line=185FA5&point=0F6E56&area=true" />
-</p>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=haidyaGabal&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=haidyaGabal&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA"/>
+
+</div>
 
 ---
 
-## 🤝 Let's Connect!
+## 🌱 Always Learning, Always Building
 
-I'm always interested in connecting with developers, learning new technologies, and exploring new opportunities.
+- Improving problem-solving skills with C#.
+- Exploring software design principles and design patterns.
+- Practicing unit testing with NUnit and xUnit.
+- Building better backend applications with ASP.NET Core.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/haidy-gabal">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/haidyaGabal">
-    <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://github.com/haidyaGabal/haidyaGabal/blob/main/Haidy_Gabal_DotNet.pdf">
-    <img src="https://img.shields.io/badge/Resume-View%20My%20CV-2C3E50?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
-  </a>
-</p>
+---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:534AB7,50:185FA5,100:0F6E56&height=120&section=footer" />
-</p>
+<div align="center">
+
+### 💬 Let's Build Something Great Together!
+
+**Have an opportunity, project, or idea? I'd love to connect!**
+
+<a href="https://www.linkedin.com/in/haidy-gabal">
+  <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/haidyaGabal">
+  <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Journey-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5A4,50:534AB7,100:312E81&height=110&section=footer" width="100%"/>
+
+</div>
