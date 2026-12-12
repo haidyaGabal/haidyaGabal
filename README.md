@@ -79,14 +79,10 @@ I believe great software is not just about making things work — it's about mak
 
 ### Database & Architecture
 
-<img src="https://skillicons.dev/icons?i=sqlserver" />
-
-<p>
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Repository%20Pattern-534AB7?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Unit%20Of%20Work-534AB7?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Clean%20Architecture-0F766E?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Dependency%20Injection-0F766E?style=flat-square"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge" />
 </p>
 
 ### Testing & Tools
