@@ -61,76 +61,54 @@ I believe great software is not just about making things work — it's about mak
 
 ---
 
-# ⚡ MY TECH ARSENAL
+⚡ My Tech Arsenal
+<div align="center">
 
-<p align="center">
-  <strong>TECHNOLOGIES &nbsp; • &nbsp; TOOLS &nbsp; • &nbsp; SOFTWARE ENGINEERING</strong>
-</p>
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+💜 Backend Development
+<img src="https://skillicons.dev/icons?i=cs,dotnet" height="55"/>
 
----
+<br/>
 
-## 01 / Backend Development
+<img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/Web%20API-512BD4?style=flat-square"/> <img src="https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square"/> <img src="https://img.shields.io/badge/Identity-512BD4?style=flat-square"/> <img src="https://img.shields.io/badge/JWT-512BD4?style=flat-square"/> <img src="https://img.shields.io/badge/LINQ-512BD4?style=flat-square"/>
 
-<sub>CORE TECHNOLOGIES</sub>
+</td> <td width="50%" align="center" valign="top">
+💙 Database & Architecture
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="27"/>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet" height="65" alt="C# and .NET"/>
-</p>
+<br/><br/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Web%20API-512BD4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/EF%20Core-68217A?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Identity-512BD4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge"/>
-</p>
+<img src="https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/Database%20Design-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/N--Tier%20Architecture-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Clean%20Architecture-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Repository%20Pattern-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Unit%20Of%20Work-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Dependency%20Injection-2563EB?style=flat-square"/>
 
----
+</td>
+</tr>
 
-## 02 / Database & Architecture
+<tr>
+<td colspan="2" align="center">
+🟢 Testing & Developer Tools
+<img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,postman,html,css,js,bootstrap" height="45"/>
 
-<sub>DATA MANAGEMENT • DESIGN PRINCIPLES • PATTERNS</sub>
+<br/><br/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Database%20Design-2563EB?style=for-the-badge"/>
-</p>
+<img src="https://img.shields.io/badge/NUnit-25A162?style=flat-square&logo=nunit&logoColor=white"/>
+<img src="https://img.shields.io/badge/xUnit-5C2D91?style=flat-square"/>
+<img src="https://img.shields.io/badge/Unit%20Testing-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/N--Tier%20Architecture-2563EB?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Clean%20Architecture-0F766E?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Repository%20Pattern-534AB7?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Unit%20Of%20Work-534AB7?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Dependency%20Injection-0F766E?style=flat-square"/>
-  <img src="https://img.shields.io/badge/DTOs-2563EB?style=flat-square"/>
-  <img src="https://img.shields.io/badge/AutoMapper-512BD4?style=flat-square"/>
-</p>
+</td>
+</tr>
+</table>
 
----
-
-## 03 / Testing & Developer Tools
-
-<sub>QUALITY • API DEVELOPMENT • WORKFLOW</sub>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,postman,html,css,js,bootstrap" height="55" alt="Developer tools and frontend technologies"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/NUnit-25A162?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/xUnit-5C2D91?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Unit%20Testing-0F766E?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-</p>
-
----
-
-<p align="center">
-  <sub>ALWAYS LEARNING. ALWAYS BUILDING. ALWAYS IMPROVING.</sub>
-</p>
+</div>
 
 ---
 
